@@ -1,11 +1,12 @@
 package compiler
 
 import (
-	"github.com/gobwas/glob/match"
-	"github.com/gobwas/glob/match/debug"
-	"github.com/gobwas/glob/syntax/ast"
 	"reflect"
 	"testing"
+
+	"github.com/vladdord/glob/match"
+	"github.com/vladdord/glob/match/debug"
+	"github.com/vladdord/glob/syntax/ast"
 )
 
 var separators = []rune{'.'}
