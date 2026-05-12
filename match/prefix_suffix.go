@@ -54,7 +54,7 @@ func (self PrefixSuffix) Len() int {
 }
 
 func (self PrefixSuffix) Match(s string) bool {
-	return strings.HasPrefix(s, self.Prefix) && strings.HasSuffix(s, self.Suffix)
+	return strings.HasPrefix(s, self.Prefix) && strings.HasSuffix(strings.TrimPrefix(s, self.Prefix), self.Suffix)
 }
 
 func (self PrefixSuffix) String() string {
