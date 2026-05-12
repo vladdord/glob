@@ -1,8 +1,8 @@
 package syntax
 
 import (
-	"github.com/gobwas/glob/syntax/ast"
-	"github.com/gobwas/glob/syntax/lexer"
+	"github.com/vladdord/glob/syntax/ast"
+	"github.com/vladdord/glob/syntax/lexer"
 )
 
 func Parse(s string) (*ast.Node, error) {

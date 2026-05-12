@@ -5,7 +5,7 @@ import (
 	"strings"
 	"unicode/utf8"
 
-	sutil "github.com/gobwas/glob/util/strings"
+	sutil "github.com/vladdord/glob/util/strings"
 )
 
 type PrefixAny struct {
